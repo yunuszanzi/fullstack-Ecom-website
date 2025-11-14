@@ -1,6 +1,15 @@
 import Fastify from "fastify";
+import { request } from "http";
 
 const fastify = Fastify();
+
+fastify.get("/health", (request, reply) => {
+  return reply.status(200).send({
+    status: "ok",
+    uptime: process.uptime(),
+    timestamp: Date.now(),
+  });
+});
 
 /**
  * Run the server!
