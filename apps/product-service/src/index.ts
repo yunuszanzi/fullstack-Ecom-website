@@ -31,7 +31,7 @@ app.get("/test", (req, res) => {
     });
   }
   res.json({
-    message: "Product service authenticated",
+    message: "Product service Authenticated!",
   });
 });
 app.listen(8000, () => {
